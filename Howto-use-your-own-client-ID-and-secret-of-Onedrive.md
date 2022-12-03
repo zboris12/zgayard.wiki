@@ -1,4 +1,6 @@
-You can use your own client ID and secret in [zgayard](https://zboris12.github.io/zgayard/src/).
+You can use your own client ID and secret in [zgayard](https://zboris12.github.io/zgayard/src/).  
+Your client ID and secret will be saved in your browser locally with **encryption**.  
+When send to the server of zgayard, they will **NOT** be saved and only used to relay the authorization of the online storage service.
 
 This is a sample of using client ID and secret of Onedrive.
 <img src="https://zboris12.github.io/zgayard/src/img/onedrive.png" width="24px" alt="Onedrive" />
